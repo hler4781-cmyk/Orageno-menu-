@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oregano Menu</title>
+<style>
+:root{--red:#e8212a;--bg:#1b1b1d;--card:#272729;--txt:#f4f4f4;--mut:#a9a9ae}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.35;padding-bottom:40px}
+header{background:var(--red);padding:22px 16px 16px;text-align:center}
+header h1{font-size:30px;letter-spacing:1px}
+header p{font-size:13px;margin-top:4px;opacity:.95}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 12px;border-bottom:1px solid #333;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--txt);text-decoration:none;background:var(--card);padding:7px 14px;border-radius:20px;font-size:14px}
+nav a:active{background:var(--red)}
+section{padding:18px 14px 0;scroll-margin-top:56px}
+h2{color:var(--red);font-size:20px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px}
+.item{display:flex;justify-content:space-between;gap:12px;background:var(--card);padding:11px 13px;border-radius:10px;margin-bottom:7px}
+.item .n{flex:1}
+.item small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
+.p{white-space:nowrap;font-weight:700;text-align:right}
+.p small{font-weight:400;color:var(--mut)}
+.deal{background:var(--card);border-left:4px solid var(--red);padding:11px 13px;border-radius:10px;margin-bottom:8px;display:flex;justify-content:space-between;gap:12px}
+.deal b{color:var(--red)}
+.deal ul{list-style:none;font-size:14px;margin-top:3px;color:#ddd}
+.deal .p{font-size:18px;align-self:center}
+.note{color:var(--mut);font-size:13px;margin:-4px 0 10px}
+footer{text-align:center;padding:26px 16px 0;color:var(--mut);font-size:13px}
+footer a{display:inline-block;margin:12px 0;background:var(--red);color:#fff;text-decoration:none;padding:11px 22px;border-radius:24px;font-weight:700}
+.cols{display:grid;grid-template-columns:1fr auto auto;gap:4px 14px;align-items:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>OREGANO</h1>
+  <p>12 PM to 12 AM &bull; Free Home Delivery</p>
+</header>
+
+<nav>
+  <a href="#deals">Deals</a><a href="#pizza">Pizza</a><a href="#burger">Burgers</a>
+  <a href="#shawarma">Shawarma</a><a href="#paratha">Paratha</a><a href="#chicken">Chicken</a>
+  <a href="#fries">Fries</a><a href="#pasta">Pasta</a><a href="#sandwich">Sandwiches</a>
+  <a href="#appetizer">Appetizers</a><a href="#drinks">Drinks</a>
+</nav>
+
+<section id="deals">
+<h2>Deals</h2>
+<div class="deal"><div><b>Deal 1</b><ul><li>Small Pizza (any flavour)</li><li>Reg Fries</li><li>Reg Drink</li></ul></div><div class="p">650</div></div>
+<div class="deal"><div><b>Deal 2</b><ul><li>1 Zinger Burger</li><li>Reg Fries</li><li>Reg Drink</li></ul></div><div class="p">490</div></div>
+<div class="deal"><div><b>Deal 3</b><ul><li>2 Small Pizza (any flavour)</li><li>2 Reg Drink</li></ul></div><div class="p">1099</div></div>
+<div class="deal"><div><b>Deal 4</b><ul><li>3 Zinger Burger</li><li>Large Fries</li><li>1 Liter Drink</li></ul></div><div class="p">1090</div></div>
+<div class="deal"><div><b>Deal 5</b><ul><li>1 Medium Pizza (any flavour)</li><li>2 Zinger Burger</li><li>Large Fries</li><li>1.5 Liter Drink</li></ul></div><div class="p">1690</div></div>
+<div class="deal"><div><b>Deal 6</b><ul><li>1 Crunchy Pasta</li><li>1 Grilled Pasta</li><li>2 Reg Drink</li></ul></div><div class="p">1190</div></div>
+<div class="deal"><div><b>Deal 7</b><ul><li>1 Reg Loaded Fries</li><li>1 Reg Tender Fries</li><li>2 Reg Drinks</li></ul></div><div class="p">1090</div></div>
+<div class="deal"><div><b>Deal 8</b><ul><li>5 Zinger Burger</li><li>2 Chicken Pcs</li><li>Large Fries</li><li>1 Liter Drink</li></ul></div><div class="p">1990</div></div>
+<div class="deal"><div><b>Deal 9</b><ul><li>1 Large Pizza (any flavour)</li><li>1.5 Liter Drink</li></ul></div><div class="p">1489</div></div>
+<div class="deal"><div><b>Deal 10</b><ul><li>1 Party Size Pizza (any flavour)</li><li>3 Zinger Burger</li><li>1.5 Liter Drink</li></ul></div><div class="p">2490</div></div>
+<div class="deal"><div><b>Deal 11</b><ul><li>4 Mini Pizza</li><li>1 Liter Drink</li></ul></div><div class="p">1200</div></div>
+<div class="deal"><div><b>Deal 12</b><ul><li>5 Shawarma</li><li>1 Liter Drink</li></ul></div><div class="p">999</div></div>
+<div class="deal"><div><b>Deal 13</b><ul><li>2 Chicken Cheese Paratha</li><li>2 Reg Drinks</li></ul></div><div class="p">999</div></div>
+</section>
+
+<section id="pizza">
+<h2>Pizza</h2>
+<p class="note">Flavours: Tikka, Fajita, BBQ, Hot &amp; Spicy, Chicken Lover, Cheese Lover, Chicken Pepperoni, Sausages</p>
+<div class="item"><div class="n">Traditional Special<small>Small 6" &bull; Medium 9" &bull; Large 12" &bull; Party 15"</small></div><div class="p">550 / 1080<br>1480 / 1700</div></div>
+<div class="item"><div class="n">Oregano Grill Special<small>Medium 9" &bull; Large 12" &bull; Party 15"</small></div><div class="p">1250 / 1560 / 1899</div></div>
+<div class="item"><div class="n">Crown Crust<small>Medium 9" &bull; Large 12" &bull; Party 15"</small></div><div class="p">1199 / 1499 / 1799</div></div>
+<div class="item"><div class="n">Kabab Crust<small>Medium 9" &bull; Large 12" &bull; Party 15"</small></div><div class="p">1199 / 1499 / 1799</div></div>
+</section>
+
+<section id="burger">
+<h2>Burgers</h2>
+<div class="item"><div class="n">Zinger Burger</div><div class="p">350</div></div>
+<div class="item"><div class="n">Reggy Burger</div><div class="p">300</div></div>
+<div class="item"><div class="n">Grilled Burger</div><div class="p">390</div></div>
+<div class="item"><div class="n">Double Dose Burger</div><div class="p">550</div></div>
+<div class="item"><div class="n">Supreme Zinger Burger</div><div class="p">590</div></div>
+</section>
+
+<section id="shawarma">
+<h2>Shawarma</h2>
+<div class="item"><div class="n">Chicken Shawarma</div><div class="p">210</div></div>
+<div class="item"><div class="n">Zinger Shawarma</div><div class="p">350</div></div>
+<div class="item"><div class="n">Arabic Shawarma</div><div class="p">390</div></div>
+</section>
+
+<section id="paratha">
+<h2>Roll Paratha</h2>
+<div class="item"><div class="n">Chicken Roll Paratha</div><div class="p">390</div></div>
+<div class="item"><div class="n">Zinger Roll Paratha</div><div class="p">450</div></div>
+<div class="item"><div class="n">Chicken &amp; Cheese Paratha</div><div class="p">550</div></div>
+</section>
+
+<section id="chicken">
+<h2>Fried Chicken</h2>
+<div class="item"><div class="n">1 Chicken Pc</div><div class="p">290</div></div>
+<div class="item"><div class="n">2 Chicken Pcs with Fries</div><div class="p">500</div></div>
+<div class="item"><div class="n">4 Chicken Pcs with Fries</div><div class="p">990</div></div>
+</section>
+
+<section id="fries">
+<h2>Fries</h2>
+<div class="item"><div class="n">Plain Fries<small>Reg 250 &bull; Large 350</small></div><div class="p">250 / 350</div></div>
+<div class="item"><div class="n">Garlic Mayo Fries<small>Large only</small></div><div class="p">350</div></div>
+<div class="item"><div class="n">Loaded Fries<small>Reg 450 &bull; Large 690</small></div><div class="p">450 / 690</div></div>
+<div class="item"><div class="n">Tender Fries<small>Reg 450 &bull; Large 690</small></div><div class="p">450 / 690</div></div>
+</section>
+
+<section id="pasta">
+<h2>Pasta</h2>
+<div class="item"><div class="n">Grilled Chicken Pasta<small>Reg 550 &bull; Large 800</small></div><div class="p">550 / 800</div></div>
+<div class="item"><div class="n">Crunchi Chicken Pasta<small>Reg 550 &bull; Large 800</small></div><div class="p">550 / 800</div></div>
+</section>
+
+<section id="sandwich">
+<h2>Special Sandwiches</h2>
+<div class="item"><div class="n">Club Sandwich</div><div class="p">390</div></div>
+<div class="item"><div class="n">Grilled Chicken Sandwich</div><div class="p">380</div></div>
+<div class="item"><div class="n">Chicken Sandwich</div><div class="p">350</div></div>
+<div class="item"><div class="n">Panini Grill with Fries</div><div class="p">490</div></div>
+</section>
+
+<section id="appetizer">
+<h2>Appetizers</h2>
+<div class="item"><div class="n">Nuggets<small>6 pcs 300 &bull; 10 pcs 550</small></div><div class="p">300 / 550</div></div>
+<div class="item"><div class="n">Hot Wings<small>6 pcs 350 &bull; 10 pcs 600</small></div><div class="p">350 / 600</div></div>
+<div class="item"><div class="n">Crispy Spicy Wings<small>6 pcs 400 &bull; 10 pcs 700</small></div><div class="p">400 / 700</div></div>
+<div class="item"><div class="n">Oven Bake Wings<small>6 pcs 400 &bull; 10 pcs 700</small></div><div class="p">400 / 700</div></div>
+</section>
+
+<section id="drinks">
+<h2>Beverages</h2>
+<div class="item"><div class="n">Regular Drink</div><div class="p">100</div></div>
+<div class="item"><div class="n">1 Liter Drink</div><div class="p">180</div></div>
+<div class="item"><div class="n">1.5 Liter Drink</div><div class="p">220</div></div>
+</section>
+
+<footer>
+  <p>Kalu Khan Main Stop Mardan, Swabi Road<br>Near Allied Bank Post Office, Kalu Khan, Swabi</p>
+  <a href="tel:03146510212">Call / WhatsApp: 0314 6510212</a>
+  <p>Timing: 12 PM to 12 AM &bull; Free Home Delivery</p>
+</footer>
+</body>
+</html>
